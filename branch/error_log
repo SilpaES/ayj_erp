@@ -1,0 +1,3 @@
+[10-Jan-2023 04:53:36 UTC] PHP Notice:  Undefined index: username in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/branch/index.php on line 7
+[10-Jan-2023 04:53:36 UTC] PHP Notice:  Undefined index: branch in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/branch/index.php on line 8
+[10-Jan-2023 04:53:36 UTC] PHP Notice:  Undefined index: company in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/branch/index.php on line 9

@@ -1,0 +1,16 @@
+[15-Mar-2024 04:38:31 UTC] PHP Notice:  Undefined index: role_id in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/index.php on line 8
+[15-Mar-2024 04:38:31 UTC] PHP Notice:  Undefined index: branch in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/index.php on line 15
+[15-Mar-2024 04:41:09 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 248
+[15-Mar-2024 04:41:14 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 248
+[15-Mar-2024 04:42:06 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 04:42:14 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 04:43:32 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 04:44:27 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 04:50:14 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 04:50:54 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 04:50:59 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 04:51:11 UTC] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/daybook_summary.php on line 247
+[15-Mar-2024 09:44:53 UTC] PHP Notice:  Undefined index: role_id in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/index.php on line 8
+[15-Mar-2024 09:44:53 UTC] PHP Notice:  Undefined index: branch in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/index.php on line 15
+[15-Mar-2024 18:44:41 UTC] PHP Notice:  Undefined index: role_id in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/index.php on line 8
+[15-Mar-2024 18:44:41 UTC] PHP Notice:  Undefined index: branch in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/bankbook/index.php on line 15
