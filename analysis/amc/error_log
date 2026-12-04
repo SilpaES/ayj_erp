@@ -1,0 +1,911 @@
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[29-Dec-2020 05:18:36 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:18:36 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:18:36 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3032
+[29-Dec-2020 05:18:36 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[29-Dec-2020 05:19:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:19:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:19:40 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3032
+[29-Dec-2020 05:19:40 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[29-Dec-2020 05:27:08 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[29-Dec-2020 05:27:08 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[29-Dec-2020 05:27:08 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:08 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:08 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[29-Dec-2020 05:27:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[29-Dec-2020 05:27:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[29-Dec-2020 05:27:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[29-Dec-2020 05:27:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3032
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[29-Dec-2020 05:27:09 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:09 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:09 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3032
+[29-Dec-2020 05:27:09 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[29-Dec-2020 05:27:36 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[29-Dec-2020 05:27:36 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[29-Dec-2020 05:27:36 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:36 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:36 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Dec-2020 05:27:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[29-Dec-2020 05:27:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[29-Dec-2020 05:27:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[29-Dec-2020 05:27:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[29-Dec-2020 05:27:36 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[29-Dec-2020 05:27:37 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3032
+[29-Dec-2020 05:27:37 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Dec-2020 00:06:40 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Dec-2020 00:06:40 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Dec-2020 00:06:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 00:06:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 00:06:40 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 00:06:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[30-Dec-2020 00:06:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[30-Dec-2020 00:06:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[30-Dec-2020 00:06:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[30-Dec-2020 00:06:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[30-Dec-2020 00:06:41 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[30-Dec-2020 00:06:41 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Dec-2020 00:09:08 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 00:09:08 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 00:09:08 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[30-Dec-2020 00:09:08 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Dec-2020 06:22:31 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 06:22:31 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 06:22:31 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[30-Dec-2020 06:22:31 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Dec-2020 06:22:46 America/New_York] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 152
+[30-Dec-2020 06:22:46 America/New_York] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 155
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Dec-2020 06:24:41 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 06:24:41 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 06:24:41 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[30-Dec-2020 06:24:41 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[08-Jan-2021 11:18:17 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[08-Jan-2021 11:18:17 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[08-Jan-2021 11:18:17 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[08-Jan-2021 11:18:17 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[08-Jan-2021 11:18:17 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[08-Jan-2021 11:18:17 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[08-Jan-2021 11:18:17 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[08-Jan-2021 11:18:17 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[08-Jan-2021 11:18:17 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[08-Jan-2021 11:18:17 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[08-Jan-2021 11:18:18 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[08-Jan-2021 11:18:18 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[15-Jan-2021 07:20:28 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[15-Jan-2021 07:20:28 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[15-Jan-2021 07:20:28 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[15-Jan-2021 07:20:28 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:15:14 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:15:14 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:15:14 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:15:14 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:15:14 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:15:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:15:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:15:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:15:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:15:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:15:15 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[16-Jan-2021 05:15:15 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:16:52 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:16:52 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:16:52 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:16:52 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:16:52 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:16:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:16:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:16:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:16:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:16:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:16:53 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[16-Jan-2021 05:16:53 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:18:47 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:18:47 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:18:47 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:18:47 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:18:47 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:18:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:18:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:18:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:18:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:18:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:18:48 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3036
+[16-Jan-2021 05:18:48 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:30:22 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:30:22 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:30:22 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:30:22 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:30:22 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:30:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:30:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:30:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:30:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:30:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:30:23 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:30:23 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:31:29 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:31:29 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:31:29 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:31:29 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:31:29 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:31:29 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:31:29 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:31:29 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:31:29 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:31:29 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:31:30 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:31:30 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:32:51 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:32:51 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:32:51 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:32:51 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:32:51 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:32:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:32:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:32:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:32:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:32:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:32:53 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:32:53 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:33:18 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:33:18 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:33:18 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:33:18 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:33:18 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:33:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:33:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:33:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:33:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:33:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:33:19 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:33:19 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:33:40 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:33:40 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:33:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:33:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:33:40 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:33:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:33:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:33:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:33:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:33:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:33:41 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:33:41 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:35:07 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:35:07 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:35:07 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:07 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:07 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:07 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:35:07 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:35:07 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:35:07 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:35:07 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:35:08 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:35:08 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:35:18 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:35:18 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:35:18 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:18 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:18 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:35:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:35:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:35:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:35:18 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:35:19 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:35:19 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:35:34 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:35:34 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:35:34 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:34 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:34 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:35:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:35:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:35:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:35:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:35:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:35:35 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:35:35 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:36:02 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:36:02 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:36:02 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:36:02 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:36:02 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:36:02 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:36:02 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:36:02 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:36:02 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:36:02 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:36:03 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:36:03 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:37:27 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:37:27 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:37:27 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:37:27 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:37:27 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:37:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:37:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:37:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:37:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:37:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:37:28 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:37:28 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:38:08 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:38:08 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:38:08 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:38:08 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:38:08 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:38:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:38:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:38:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:38:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:38:08 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:38:09 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:38:09 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:45:47 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:45:47 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:45:47 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:45:47 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:45:47 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:45:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:45:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:45:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:45:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:45:47 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:45:48 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3038
+[16-Jan-2021 05:45:48 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:46:50 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:46:50 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:46:50 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:46:50 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:46:50 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:46:50 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:46:50 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:46:50 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:46:50 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:46:50 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:46:51 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:46:51 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:47:55 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:47:55 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:47:55 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:47:55 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:47:55 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:47:55 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:47:55 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:47:55 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:47:55 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:47:55 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:47:57 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:47:57 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:48:21 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:48:21 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:48:21 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:48:21 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:48:21 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:48:21 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:48:21 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:48:21 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:48:21 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:48:21 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:48:22 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:48:22 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:49:22 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:49:22 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:49:22 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:49:22 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:49:22 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:49:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:49:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:49:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:49:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:49:22 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:49:23 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:49:23 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:50:14 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:50:14 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:50:14 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:50:14 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:50:14 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:50:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:50:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:50:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:50:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:50:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:50:15 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:50:15 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:51:52 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:51:52 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:51:52 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:51:52 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:51:52 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:51:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:51:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:51:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:51:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:51:52 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:51:53 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:51:53 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:52:14 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:52:14 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:52:14 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:52:14 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:52:14 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:52:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:52:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:52:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:52:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:52:14 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:52:15 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:52:15 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:52:49 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:52:49 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:52:49 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:52:49 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:52:49 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:52:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:52:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:52:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:52:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:52:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:53:12 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:53:12 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:53:12 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:53:12 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:53:12 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:53:12 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:53:12 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:53:12 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:53:12 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:53:12 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:53:13 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:53:13 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:53:58 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:53:58 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:53:58 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:53:58 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:53:58 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:53:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:53:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:53:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:53:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:53:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:53:59 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:53:59 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 05:57:10 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 05:57:10 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 05:57:10 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:57:10 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:57:10 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 05:57:10 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 05:57:10 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 05:57:10 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 05:57:10 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 05:57:10 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 05:57:11 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 05:57:11 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 06:09:31 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 06:09:31 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 06:09:31 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:09:31 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:09:31 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:09:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 06:09:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 06:09:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 06:09:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 06:09:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 06:09:32 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 06:09:32 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 06:29:40 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 06:29:40 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 06:29:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:29:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:29:40 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:29:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 06:29:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 06:29:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 06:29:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 06:29:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 06:29:41 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 06:29:41 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 06:31:44 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 06:31:44 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 06:31:44 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:31:44 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:31:44 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:31:44 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 06:31:44 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 06:31:44 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 06:31:44 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 06:31:44 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 06:31:45 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 06:31:45 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Jan-2021 06:32:57 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:32:57 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:32:57 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Jan-2021 06:32:57 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Feb-2021 01:52:27 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Feb-2021 01:52:27 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Feb-2021 01:52:27 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Feb-2021 01:52:27 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant barid - assumed 'barid' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 28
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 61
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant code - assumed 'code' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 62
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant name - assumed 'name' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 63
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant srate - assumed 'srate' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 64
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant mrp - assumed 'mrp' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 65
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant unit - assumed 'unit' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 66
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant mainunit - assumed 'mainunit' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 67
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant barcode - assumed 'barcode' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 68
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant cgstper - assumed 'cgstper' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 69
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant sgstper - assumed 'sgstper' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 70
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant staxincl - assumed 'staxincl' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 71
+[16-Feb-2021 01:53:03 America/New_York] PHP Warning:  Use of undefined constant taxrate - assumed 'taxrate' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 72
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[16-Feb-2021 01:53:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Feb-2021 01:53:40 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Feb-2021 01:53:40 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[16-Feb-2021 01:53:40 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[19-Mar-2021 04:25:15 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[19-Mar-2021 04:25:15 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[19-Mar-2021 04:25:15 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/header.php on line 3
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[19-Mar-2021 04:25:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[19-Mar-2021 04:25:16 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[19-Mar-2021 04:25:16 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[29-Mar-2021 03:50:06 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[29-Mar-2021 03:50:06 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[29-Mar-2021 03:50:06 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Mar-2021 03:50:06 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Mar-2021 03:50:06 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Mar-2021 03:50:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[29-Mar-2021 03:50:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[29-Mar-2021 03:50:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[29-Mar-2021 03:50:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[29-Mar-2021 03:50:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[29-Mar-2021 03:50:07 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[29-Mar-2021 03:50:07 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[29-Mar-2021 23:59:04 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Mar-2021 23:59:04 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Mar-2021 23:59:04 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[29-Mar-2021 23:59:04 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Mar-2021 00:14:31 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 00:14:31 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 00:14:31 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 00:14:31 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 00:14:31 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 00:14:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[30-Mar-2021 00:14:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[30-Mar-2021 00:14:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[30-Mar-2021 00:14:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[30-Mar-2021 00:14:31 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[30-Mar-2021 00:14:32 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[30-Mar-2021 00:14:32 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 00:15:06 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 00:15:06 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 00:15:06 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[30-Mar-2021 00:15:06 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 05:54:58 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:54:58 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:54:58 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 468
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 520
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 532
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 534
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 541
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3039
+[30-Mar-2021 05:54:58 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 05:56:27 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:56:27 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:56:27 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[30-Mar-2021 05:56:27 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Mar-2021 05:57:45 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 05:57:45 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 05:57:45 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:57:45 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:57:45 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:57:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[30-Mar-2021 05:57:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[30-Mar-2021 05:57:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[30-Mar-2021 05:57:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[30-Mar-2021 05:57:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[30-Mar-2021 05:57:49 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[30-Mar-2021 05:57:49 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Mar-2021 05:59:19 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 05:59:19 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 05:59:19 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:59:19 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:59:19 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 05:59:19 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[30-Mar-2021 05:59:19 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[30-Mar-2021 05:59:19 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[30-Mar-2021 05:59:19 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[30-Mar-2021 05:59:19 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[30-Mar-2021 05:59:36 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[30-Mar-2021 05:59:36 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Mar-2021 06:04:54 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 06:04:54 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 06:04:54 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 06:04:54 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 06:04:54 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 06:04:54 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[30-Mar-2021 06:04:54 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[30-Mar-2021 06:04:54 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[30-Mar-2021 06:04:54 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[30-Mar-2021 06:04:54 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  Undefined variable: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 23
+[30-Mar-2021 06:14:49 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 06:14:49 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 06:14:49 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[30-Mar-2021 06:14:49 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[01-Apr-2021 01:55:41 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[01-Apr-2021 01:55:41 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[01-Apr-2021 01:55:41 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[01-Apr-2021 01:55:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[01-Apr-2021 01:55:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[01-Apr-2021 01:55:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[01-Apr-2021 01:55:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[01-Apr-2021 01:55:41 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[01-Apr-2021 01:55:41 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[01-Apr-2021 03:31:06 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[01-Apr-2021 03:31:06 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[01-Apr-2021 03:31:06 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[01-Apr-2021 03:31:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[01-Apr-2021 03:31:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[01-Apr-2021 03:31:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[01-Apr-2021 03:31:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[01-Apr-2021 03:31:06 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[01-Apr-2021 03:31:06 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[07-Apr-2021 02:45:15 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[07-Apr-2021 02:45:15 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[07-Apr-2021 02:45:15 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[07-Apr-2021 02:45:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[07-Apr-2021 02:45:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[07-Apr-2021 02:45:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[07-Apr-2021 02:45:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[07-Apr-2021 02:45:15 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[07-Apr-2021 02:45:15 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[09-Apr-2021 02:49:05 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:49:05 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:49:05 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:49:05 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[09-Apr-2021 02:49:05 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[09-Apr-2021 02:49:05 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[09-Apr-2021 02:49:05 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[09-Apr-2021 02:49:05 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[09-Apr-2021 02:49:06 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[09-Apr-2021 02:50:05 America/New_York] PHP Warning:  Use of undefined constant barid - assumed 'barid' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 28
+[09-Apr-2021 02:51:09 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:51:09 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:51:09 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:51:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[09-Apr-2021 02:51:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[09-Apr-2021 02:51:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[09-Apr-2021 02:51:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[09-Apr-2021 02:51:09 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[09-Apr-2021 02:51:09 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Warning:  Use of undefined constant lid - assumed 'lid' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 35
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 36
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined index: duedate in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 39
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined offset: 2 in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 41
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined offset: 1 in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 41
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined index: crdays in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 56
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 64
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined index: cardno in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 68
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined index: cardname in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 69
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined index: crdays in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 70
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Warning:  Use of undefined constant entno - assumed 'entno' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 90
+[09-Apr-2021 12:21:09 Asia/Kolkata] PHP Notice:  Undefined offset: 0 in /home/anikayaj/public_html/anikayaj-erp/amc/insert.php on line 90
+[09-Apr-2021 02:54:51 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:54:51 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:54:51 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[09-Apr-2021 02:54:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[09-Apr-2021 02:54:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[09-Apr-2021 02:54:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[09-Apr-2021 02:54:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[09-Apr-2021 02:54:51 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[09-Apr-2021 02:54:51 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[09-Apr-2021 02:54:56 America/New_York] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 152
+[09-Apr-2021 02:54:56 America/New_York] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 155
+[16-Apr-2021 03:43:34 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 03:43:34 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 03:43:34 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 03:43:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[16-Apr-2021 03:43:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[16-Apr-2021 03:43:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[16-Apr-2021 03:43:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[16-Apr-2021 03:43:34 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[16-Apr-2021 03:43:34 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[16-Apr-2021 03:43:40 America/New_York] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 152
+[16-Apr-2021 03:43:40 America/New_York] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 155
+[16-Apr-2021 08:06:45 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:06:45 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:06:45 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:06:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[16-Apr-2021 08:06:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[16-Apr-2021 08:06:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[16-Apr-2021 08:06:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[16-Apr-2021 08:06:45 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[16-Apr-2021 08:06:46 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[16-Apr-2021 08:06:53 America/New_York] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 152
+[16-Apr-2021 08:06:53 America/New_York] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 155
+[16-Apr-2021 08:06:53 America/New_York] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 152
+[16-Apr-2021 08:06:53 America/New_York] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 155
+[16-Apr-2021 08:11:03 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:11:03 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:11:03 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:11:03 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[16-Apr-2021 08:11:03 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[16-Apr-2021 08:11:03 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[16-Apr-2021 08:11:03 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[16-Apr-2021 08:11:03 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[16-Apr-2021 08:11:03 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[16-Apr-2021 08:11:32 America/New_York] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 152
+[16-Apr-2021 08:11:32 America/New_York] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 155
+[16-Apr-2021 08:14:32 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:14:32 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:14:32 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:14:32 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[16-Apr-2021 08:14:32 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[16-Apr-2021 08:14:32 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[16-Apr-2021 08:14:32 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[16-Apr-2021 08:14:32 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[16-Apr-2021 08:14:33 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[16-Apr-2021 08:14:56 America/New_York] PHP Warning:  Use of undefined constant barid - assumed 'barid' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 28
+[16-Apr-2021 08:15:59 America/New_York] PHP Warning:  Use of undefined constant barid - assumed 'barid' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 28
+[16-Apr-2021 08:15:59 America/New_York] PHP Warning:  Use of undefined constant barid - assumed 'barid' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 28
+[16-Apr-2021 08:16:48 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:16:48 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:16:48 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 08:16:48 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[16-Apr-2021 08:16:48 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[16-Apr-2021 08:16:48 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[16-Apr-2021 08:16:48 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[16-Apr-2021 08:16:48 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[16-Apr-2021 08:16:49 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[16-Apr-2021 08:17:00 America/New_York] PHP Warning:  Use of undefined constant barid - assumed 'barid' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 28
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 61
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant code - assumed 'code' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 62
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant name - assumed 'name' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 63
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant srate - assumed 'srate' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 64
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant mrp - assumed 'mrp' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 65
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant unit - assumed 'unit' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 66
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant mainunit - assumed 'mainunit' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 67
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant barcode - assumed 'barcode' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 68
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant cgstper - assumed 'cgstper' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 69
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant sgstper - assumed 'sgstper' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 70
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant staxincl - assumed 'staxincl' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 71
+[16-Apr-2021 08:17:01 America/New_York] PHP Warning:  Use of undefined constant taxrate - assumed 'taxrate' (this will throw an Error in a future version of PHP) in /home/anikayaj/public_html/anikayaj-erp/amc/searchcode.php on line 72
+[16-Apr-2021 11:16:25 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 11:16:25 America/New_York] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 11:16:25 America/New_York] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 197
+[16-Apr-2021 11:16:25 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 471
+[16-Apr-2021 11:16:25 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 523
+[16-Apr-2021 11:16:25 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 535
+[16-Apr-2021 11:16:25 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 537
+[16-Apr-2021 11:16:25 America/New_York] PHP Notice:  Undefined variable: idno in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 544
+[16-Apr-2021 11:16:26 America/New_York] PHP Notice:  Undefined variable: itemscount in /home/anikayaj/public_html/anikayaj-erp/amc/index.php on line 3042
+[16-Apr-2021 11:16:39 America/New_York] PHP Notice:  Undefined index: rcvamt in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 152
+[16-Apr-2021 11:16:39 America/New_York] PHP Notice:  Undefined index: employee in /home/anikayaj/public_html/anikayaj-erp/amc/invoiceajax.php on line 155
+[28-May-2022 16:31:28 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[28-May-2022 16:31:28 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[28-May-2022 16:31:28 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[28-May-2022 16:31:28 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[28-May-2022 16:31:28 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[28-May-2022 16:31:28 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[28-May-2022 16:31:28 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[28-May-2022 16:31:28 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[14-Sep-2022 11:50:49 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[14-Sep-2022 11:50:49 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[14-Sep-2022 11:50:49 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[14-Sep-2022 11:50:49 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[14-Sep-2022 11:50:49 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[14-Sep-2022 11:50:49 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[14-Sep-2022 11:50:49 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[14-Sep-2022 11:50:49 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[29-Apr-2023 13:44:36 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[29-Apr-2023 13:44:36 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[29-Apr-2023 13:44:36 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[29-Apr-2023 13:44:36 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[29-Apr-2023 13:44:36 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[29-Apr-2023 13:44:36 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[29-Apr-2023 13:44:36 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[29-Apr-2023 13:44:36 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[17-May-2023 04:02:42 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[17-May-2023 04:02:42 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[17-May-2023 04:02:42 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[17-May-2023 04:02:42 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[17-May-2023 04:02:42 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[17-May-2023 04:02:42 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[17-May-2023 04:02:42 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[17-May-2023 04:02:42 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant barid - assumed 'barid' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 28
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant id - assumed 'id' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 61
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant code - assumed 'code' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 62
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant name - assumed 'name' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 63
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant srate - assumed 'srate' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 64
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant mrp - assumed 'mrp' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 65
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant unit - assumed 'unit' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 66
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant mainunit - assumed 'mainunit' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 67
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant barcode - assumed 'barcode' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 68
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant cgstper - assumed 'cgstper' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 69
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant sgstper - assumed 'sgstper' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 70
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant staxincl - assumed 'staxincl' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 71
+[17-May-2023 04:03:33 UTC] PHP Warning:  Use of undefined constant taxrate - assumed 'taxrate' (this will throw an Error in a future version of PHP) in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/searchcode.php on line 72
+[11-Jul-2023 10:18:31 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[11-Jul-2023 10:18:31 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[11-Jul-2023 10:18:31 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[11-Jul-2023 10:18:31 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[11-Jul-2023 10:18:31 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[11-Jul-2023 10:18:31 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[11-Jul-2023 10:18:31 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[11-Jul-2023 10:18:31 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[26-Jul-2023 11:06:25 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[26-Jul-2023 11:06:25 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[26-Jul-2023 11:06:25 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[26-Jul-2023 11:06:25 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[26-Jul-2023 11:06:25 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[26-Jul-2023 11:06:25 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[26-Jul-2023 11:06:25 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[26-Jul-2023 11:06:25 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[26-Jul-2023 11:07:43 UTC] PHP Notice:  Undefined index: rcvamt in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/invoiceajax.php on line 152
+[26-Jul-2023 11:07:43 UTC] PHP Notice:  Undefined index: employee in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/invoiceajax.php on line 155
+[01-Aug-2023 07:35:11 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[01-Aug-2023 07:35:11 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[01-Aug-2023 07:35:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[01-Aug-2023 07:35:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[01-Aug-2023 07:35:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[01-Aug-2023 07:35:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[01-Aug-2023 07:35:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[01-Aug-2023 07:35:11 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[01-Aug-2023 07:38:17 UTC] PHP Notice:  Undefined index: rcvamt in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/invoiceajax.php on line 152
+[01-Aug-2023 07:38:17 UTC] PHP Notice:  Undefined index: employee in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/invoiceajax.php on line 155
+[01-Aug-2023 08:48:02 UTC] PHP Notice:  Undefined index: branch in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/agreement_print.php on line 5
+[01-Aug-2023 08:48:02 UTC] PHP Notice:  Undefined index: role_id in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/agreement_print.php on line 6
+[01-Aug-2023 08:48:02 UTC] PHP Notice:  Undefined index: branch in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/agreement_print.php on line 13
+[01-Aug-2023 08:48:02 UTC] PHP Notice:  Undefined index: company in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/agreement_print.php on line 15
+[01-Aug-2023 08:48:02 UTC] PHP Notice:  Undefined index: company_name in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/agreement_print.php on line 61
+[04-Sep-2023 07:58:37 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[04-Sep-2023 07:58:37 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[04-Sep-2023 07:58:37 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[04-Sep-2023 07:58:37 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[04-Sep-2023 07:58:37 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[04-Sep-2023 07:58:37 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[04-Sep-2023 07:58:37 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[04-Sep-2023 07:58:37 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[19-Sep-2023 02:14:04 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[19-Sep-2023 02:14:04 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[19-Sep-2023 02:14:04 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[19-Sep-2023 02:14:04 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[19-Sep-2023 02:14:04 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[19-Sep-2023 02:14:04 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[19-Sep-2023 02:14:04 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[19-Sep-2023 02:14:04 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
+[25-Sep-2023 16:38:11 UTC] PHP Warning:  include(../config/sidenavbar.php): failed to open stream: No such file or directory in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[25-Sep-2023 16:38:11 UTC] PHP Warning:  include(): Failed opening '../config/sidenavbar.php' for inclusion (include_path='.:/opt/alt/php73/usr/share/pear') in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 197
+[25-Sep-2023 16:38:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 471
+[25-Sep-2023 16:38:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 523
+[25-Sep-2023 16:38:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 535
+[25-Sep-2023 16:38:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 537
+[25-Sep-2023 16:38:11 UTC] PHP Notice:  Undefined variable: idno in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 544
+[25-Sep-2023 16:38:11 UTC] PHP Notice:  Undefined variable: itemscount in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/amc/index.php on line 3042
