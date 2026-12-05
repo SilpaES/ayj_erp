@@ -1,0 +1,4 @@
+[21-Sep-2020 03:22:41 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/header.php on line 3
+[21-Sep-2020 03:22:41 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[02-Dec-2020 23:30:50 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[03-Dec-2020 23:47:07 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
