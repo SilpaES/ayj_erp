@@ -1,0 +1,23 @@
+[19-Nov-2020 04:10:20 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:10:20 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 04:11:06 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:11:06 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 04:11:14 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:11:14 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 04:11:35 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:11:35 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 04:14:18 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:14:18 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 14:44:33 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/anikayaj/public_html/anikayaj-erp/Item_details/invoiceajax.php on line 30
+[19-Nov-2020 04:15:32 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:15:32 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 04:16:14 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:16:14 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 04:16:28 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[19-Nov-2020 04:16:28 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[19-Nov-2020 14:46:59 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/anikayaj/public_html/anikayaj-erp/Item_details/invoiceajax.php on line 30
+[19-Nov-2020 14:48:52 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/anikayaj/public_html/anikayaj-erp/Item_details/invoiceajax.php on line 30
+[12-Jan-2021 00:02:37 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[12-Jan-2021 00:02:37 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[12-Jan-2021 00:05:02 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/config/report.php on line 10
+[12-Jan-2021 00:05:02 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2

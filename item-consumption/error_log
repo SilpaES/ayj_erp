@@ -1,0 +1,10 @@
+[05-Apr-2021 04:04:27 America/New_York] PHP Notice:  Undefined index: role_id in /home/anikayaj/public_html/anikayaj-erp/item-consumption/index.php on line 8
+[05-Apr-2021 04:04:27 America/New_York] PHP Notice:  Undefined index: branch in /home/anikayaj/public_html/anikayaj-erp/item-consumption/index.php on line 15
+[05-Apr-2021 04:04:27 America/New_York] PHP Notice:  Undefined index: role_id in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 2
+[05-Apr-2021 04:04:27 America/New_York] PHP Notice:  Undefined index: userid in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 3
+[05-Apr-2021 04:04:27 America/New_York] PHP Notice:  Undefined index: branch in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 4
+[05-Apr-2021 04:04:27 America/New_York] PHP Notice:  Undefined index: branch in /home/anikayaj/public_html/anikayaj-erp/theme/set-theme.php on line 11
+[05-Apr-2021 04:04:28 America/New_York] PHP Notice:  Undefined index: branch in /home/anikayaj/public_html/anikayaj-erp/item-consumption/index.php on line 217
+[05-Apr-2021 04:04:28 America/New_York] PHP Notice:  Undefined offset: 0 in /home/anikayaj/public_html/anikayaj-erp/item-consumption/index.php on line 225
+[05-Apr-2021 04:04:28 America/New_York] PHP Notice:  Undefined index: c_name in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 7
+[05-Apr-2021 04:04:28 America/New_York] PHP Notice:  Undefined index: u_name in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 7
