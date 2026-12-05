@@ -1,0 +1,18 @@
+[21-Sep-2020 02:25:16 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/header.php on line 3
+[21-Sep-2020 02:25:16 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[21-Sep-2020 03:17:51 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/header.php on line 3
+[21-Sep-2020 03:17:51 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Sep-2020 00:59:44 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[30-Sep-2020 10:29:58 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/anikayaj/public_html/anikayaj-erp/Report_Daywise_Outstand/invoiceajax.php on line 53
+[30-Sep-2020 10:29:58 Asia/Kolkata] PHP Notice:  Undefined variable: row_inv in /home/anikayaj/public_html/anikayaj-erp/Report_Daywise_Outstand/invoiceajax.php on line 102
+[15-Jan-2021 00:28:33 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[15-Jan-2021 10:58:50 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/anikayaj/public_html/anikayaj-erp/Report_Daywise_Outstand/invoiceajax.php on line 53
+[15-Jan-2021 10:58:50 Asia/Kolkata] PHP Notice:  Undefined variable: row_inv in /home/anikayaj/public_html/anikayaj-erp/Report_Daywise_Outstand/invoiceajax.php on line 102
+[08-Feb-2021 05:54:24 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[01-Jul-2022 17:11:41 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/Report_Daywise_Outstand/invoiceajax.php on line 53
+[01-Jul-2022 17:11:41 Asia/Kolkata] PHP Notice:  Undefined variable: row_inv in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/Report_Daywise_Outstand/invoiceajax.php on line 102
+[05-Jul-2022 13:36:26 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/Report_Daywise_Outstand/invoiceajax.php on line 53
+[05-Jul-2022 13:36:26 Asia/Kolkata] PHP Notice:  Undefined variable: row_inv in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/Report_Daywise_Outstand/invoiceajax.php on line 102
+[04-Nov-2023 15:47:30 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/Report_Daywise_Outstand/invoiceajax.php on line 53
+[04-Nov-2023 15:47:30 Asia/Kolkata] PHP Notice:  Undefined variable: row_inv in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/Report_Daywise_Outstand/invoiceajax.php on line 102
+[04-Nov-2023 15:47:50 Asia/Kolkata] PHP Notice:  Undefined variable: html in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/Report_Daywise_Outstand/invoiceajax.php on line 144
