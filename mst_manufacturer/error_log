@@ -1,0 +1,11 @@
+[21-Sep-2020 02:11:44 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/header.php on line 3
+[21-Sep-2020 02:11:44 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[03-Nov-2020 01:33:53 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[03-Nov-2020 01:55:15 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[03-Nov-2020 01:56:03 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[12-Nov-2020 04:28:31 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[18-Nov-2020 22:36:37 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[18-Nov-2020 22:38:00 America/New_York] PHP Notice:  session_start(): A session had already been started - ignoring in /home/anikayaj/public_html/anikayaj-erp/footer.php on line 2
+[10-Jan-2023 04:54:05 UTC] PHP Notice:  Undefined index: finid in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/mst_manufacturer/index.php on line 3
+[10-Jan-2023 04:54:05 UTC] PHP Notice:  Undefined index: c_name in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/footer.php on line 7
+[10-Jan-2023 04:54:05 UTC] PHP Notice:  Undefined index: u_name in /home/lw9on6vcqg0z/public_html/ayjsoft-erp/footer.php on line 7
