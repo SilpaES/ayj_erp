@@ -1,0 +1,195 @@
+
+<?php
+  session_start();
+  include('../config/database_connection.php');
+  date_default_timezone_set('Asia/Kolkata');
+  $from=date("Y-m-d",strtotime($_POST['ddfrom']));  
+  $to=date("Y-m-d",strtotime($_POST['ddto']));
+
+    $branch=0;
+   
+  $role_id=$_SESSION['role_id'];
+ if( $role_id == 1)
+ {
+ $branch= $_SESSION['selbranch'] ;
+ }
+ else
+ {
+$branch=$_SESSION['branch'];
+}
+
+  $sql="SELECT DISTINCT DATE(edate) AS idate FROM `pur` WHERE (edate BETWEEN '".$from."' AND '".$to."') AND brid='".$branch."' ORDER BY edate ASC ";
+
+$statement = $connect->prepare($sql);
+if($statement->execute())
+{
+    $count = $statement->rowCount();
+    if($count==0)
+    {
+      $html="<center><font style='color:red'>No data Found";
+    
+    }
+    else{
+
+$html='
+<style type="text/css">
+  table, th, td {
+    border: 1px solid black;
+    padding: 8px;
+    line-height: 1.42857143;
+    font-size: 13px;
+  }
+  table {
+    border-collapse: collapse;
+  }
+
+  @media print{@page {size: portrait}}
+
+  </style>
+  <table style="width:100%;" id="tblCustomers">
+      <tr>
+        <th colspan="7" style="text-align:center;">';
+
+          $sqlbrnch = "select branch.name as brname, company.name as cmpname, branch.address as braddress, branch.GSTNO as GSTNO,  branch.TINno as TINNO from branch LEFT JOIN company ON company.id=branch.company_id where branch.id ='$branch'";
+          $statementbrnch = $connect->prepare($sqlbrnch);
+          $statementbrnch->execute();
+          $rowbrnch = $statementbrnch->fetch(PDO::FETCH_ASSOC);
+          $html.='
+         <h4><b>'.
+  $rowbrnch['cmpname'].'<br></h4><h5>'.$rowbrnch['braddress'].'<br>
+   GST NO : '.$rowbrnch['GSTNO'].'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+   '.$rowbrnch['TINNO'].'</b></table>
+      <table style="width:100%;">
+      <thead>
+      <tr>
+       <th colspan="7" style="text-align:center;">
+       Itemwise Purchase Report from '. date('d/M/Y',strtotime($_POST['ddfrom'])).' to '. date('d/M/Y',strtotime($_POST['ddto'])).'</h5>
+        </th>
+      </tr> 
+      
+     <tr class="border">
+        <th>Date</th>
+        <th>Doc.No</th>
+        <th> Party </th>
+        <th> Item </th>
+        <th class="text-right padding_report padding_report"> Tot.Qty</th>
+        <th style="text-align:right"> Amt</th>
+        <th style="text-align:right"> Net Amt</th>
+       
+      </tr>
+    </thead>
+    <tbody>';
+      $i=0;
+      $GrandTot=0;
+      $GrandQty=0;
+      while($row = $statement->fetch(PDO::FETCH_ASSOC))
+      {
+        if(isset($_POST['item'])&&($_POST['item']!='')){
+            $sql_inv="SELECT i.id,i.brid,i.entno,i.edate,idt.itemid,idt.qty,idt.netamt,idt.icode,idt.brid,i.acid from purdet as idt LEFT JOIN pur as
+            i ON i.id=idt.pid WHERE i.edate='".$row['idate']."' AND idt.itemid='".$_POST['item']."' AND idt.brid='".$branch."'";
+            
+        
+      }
+      else
+      {
+        $sql_inv="SELECT i.id,i.brid,i.entno,i.edate,idt.itemid,idt.qty,idt.netamt,idt.icode,idt.brid,i.acid from purdet as idt LEFT JOIN pur
+        as i ON i.id=idt.pid WHERE i.edate='".$row['idate']."' AND idt.brid='".$branch."'";
+        
+      }
+//echo $sql_inv;
+$statement_inv = $connect->prepare($sql_inv);
+if($statement_inv->execute())
+{
+  $totatal_amt=0;
+  $totatal_qty=0;
+  $bill_number_check="";
+  while($row_inv = $statement_inv->fetch(PDO::FETCH_ASSOC))
+      {
+        $i++;
+        $cutomer_name="";
+        $html.='
+        <tr>
+          <td>'. date('d/m/Y',strtotime($row_inv['edate'])).'</td>
+          <td>';
+            $entno= $row_inv['entno'];
+            
+
+            $acid= $row_inv['acid'];
+            if ($bill_number_check!=$row_inv['entno']) 
+            {
+              $entno=$row_inv['entno'];
+              // --- fetches the customer name --
+              $query2 = $connect->prepare("select name from accledger where lid='".$acid."'");
+              $query2->execute();
+              $cutomer_data = $query2->fetch(PDO::FETCH_BOTH);
+              $cutomer_name=$cutomer_data['name'];
+            }
+            else
+            {
+              $entno="&nbsp;''";
+              $cutomer_name="&nbsp;&nbsp;&nbsp;''";
+            }
+
+            $html.= $entno.'</td><td>';
+            $html.= $cutomer_name.'</td>
+          <td>';
+          if( $row_inv['icode']==100)
+          {
+              $html.= "Vegitables & Fruits";
+              $mrp=$row_inv['amt'];
+          }
+          else{
+            $itid= $row_inv['itemid'];
+            $sql3 = "select name,mrp from mst_item where id='".$itid."'";
+            $statement3 = $connect->prepare($sql3);
+            $statement3->execute();
+            $row3 = $statement3->fetch(PDO::FETCH_ASSOC);
+            $html.= $row3['name'];
+            $mrp=$row3['mrp'];
+            }
+            $html.='</td>
+          <td style="text-align:right">'. $row_inv['qty'].'</td>
+          <td style="text-align:right">'. $mrp.'</td>
+          <td style="text-align:right">'. $row_inv['netamt'].'</td>';
+          
+        $totatal_amt=$totatal_amt+$row_inv['netamt'];
+        $totatal_qty=$totatal_qty+$row_inv['qty'];
+        $bill_number_check=$row_inv['entno'];
+
+      }
+    }
+    $html.='
+    <tr>
+      <td colspan="4" style="text-align:right"><b>Total</b></td>
+      <td style="text-align: right;"> <b> '. number_format($totatal_qty,3, '.', '').'</b></td>
+      <td></td>
+      <td style="text-align: right;"><b> '. number_format($totatal_amt, 2, '.', '').'</b></td>
+      </tr>';
+   $GrandTot=$GrandTot+$totatal_amt; 
+   $GrandQty=$GrandQty+$totatal_qty; 
+
+  }
+    $html.='
+    <tr><td colspan="4" style="text-align:right"><b>Grand Total</b></td>
+      <td style="text-align: right;"> <b> '. number_format($GrandQty, 3, '.', '').'</b></td>
+      <td></td>
+      <td style="text-align: right;"><b> '. number_format($GrandTot, 2, '.', '').'</b></td>
+      </tr>
+    </tbody>
+      <tfoot>
+                <tr>
+                    <td colspan="7">'.date("d-m-Y h:i:sa").'</td>
+                </tr>
+            </tfoot>
+  </table>';
+
+}
+}
+if($GrandQty==0)
+{
+  echo "<center><font style='color:red'>No Data Found";
+}
+else
+{
+echo $html;
+}
